@@ -1,5 +1,5 @@
 # Mobile app working guidance
 
-For any iOS feature, implementation, or release preparation in this directory, consult [`../../docs/ios/app-review-checklist.md`](../../docs/ios/app-review-checklist.md) and account for the relevant App Review requirements while designing the feature.
+For iOS features, implementation, or release preparation in this directory, consult [`../../docs/ios/app-review-checklist.md`](../../docs/ios/app-review-checklist.md). For Android and Google Play work, consult [`../../docs/android/google-play-policy-checklist.md`](../../docs/android/google-play-policy-checklist.md). For shared features, consider both platform checklists and account for the relevant requirements while designing the feature.
 
-The checklist summarizes the Apple App Review Guidelines pasted into this project; that copy says it was last updated October 16, 2026. Apple describes the guidelines as a living document, so verify the current Apple guidance for feature-specific decisions and before App Store submission. Do not treat this checklist as a guarantee of approval.
+The iOS checklist summarizes the Apple App Review Guidelines pasted into this project; that copy says it was last updated October 16, 2026. The Android checklist summarizes the Google Play policy excerpt pasted into this project. Both platform policies can change, so verify current official guidance for feature-specific decisions and before store submission. These checklists do not guarantee approval.
