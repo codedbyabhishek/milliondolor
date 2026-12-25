@@ -5,6 +5,14 @@
     "apps/*",
     "packages/*"
   ],
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.8"
+    }
+  },
+  "devDependencies": {
+    "minimatch": "^11.0.8"
+  },
   "scripts": {
     "web": "npm run dev --workspace @milliondolor/web",
     "web:build": "npm run build --workspace @milliondolor/web",
