@@ -1,5 +1,3 @@
-# Web app
+# Mise web app
 
-Place the browser-based application here.
-
-Recommended options: Next.js for a full-stack React app, or Vite + React for a client-side app.
+Responsive recipe manager built with Vite and React. Start it from the repository root with `npm run web`.

@@ -1,8 +1,8 @@
-# Mobile app
+# Mise mobile app
 
-Place the iOS and Android application here.
+Cross-platform iOS and Android recipe manager built with Expo and React Native. Start the Expo development server from the repository root with `npm run mobile`.
 
-Recommended options: Expo / React Native when sharing JavaScript or TypeScript with the web app, or Flutter for a Dart-first mobile stack.
+The web and mobile apps share recipe models and starter recipes from `packages/shared`. User data stays on the device in this first version.
 
 For platform-specific implementation and release work, follow the relevant checklist:
 

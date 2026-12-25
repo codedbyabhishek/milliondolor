@@ -1,0 +1,13 @@
+{
+  "name": "milliondolor-recipe-manager",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "web": "npm run dev --workspace @milliondolor/web",
+    "web:build": "npm run build --workspace @milliondolor/web",
+    "mobile": "npm run start --workspace @milliondolor/mobile"
+  }
+}

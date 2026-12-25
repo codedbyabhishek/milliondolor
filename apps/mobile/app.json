@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Mise",
+    "slug": "mise-recipes",
+    "scheme": "mise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.milliondolor.mise"
+    },
+    "android": {
+      "package": "com.milliondolor.mise",
+      "adaptiveIcon": {
+        "backgroundColor": "#314c38"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

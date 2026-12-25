@@ -1,30 +1,30 @@
 # Milliondolor
 
-Starter repository for a product with a web app and a cross-platform mobile app.
+Mise is a recipe manager for collecting recipes, saving favorites, and building a shopping list. The web app and iOS/Android app share recipe types and starter content.
+
+## Run the apps
+
+```bash
+npm install
+npm run web
+```
+
+For the iOS and Android app:
+
+```bash
+npm run mobile
+```
+
+The first version stores recipes, favorites, and shopping list items on the device. There is no account or sync service yet.
 
 ## Project layout
 
 ```text
-apps/
-  web/       Web application
-  mobile/    Cross-platform mobile application
-packages/
-  shared/    Shared types, utilities, and business logic
+apps/web/       Responsive browser app (Vite + React)
+apps/mobile/    iOS and Android app (Expo + React Native)
+packages/shared/Shared recipe models and starter recipes
+docs/ios/       App Store review project guidance
+docs/android/   Google Play policy project guidance
 ```
 
-## Suggested next steps
-
-1. Choose the web framework (for example, Next.js or Vite + React).
-2. Choose the mobile framework (for example, Expo / React Native or Flutter).
-3. Keep reusable code in `packages/shared` so both apps use the same domain models and validation.
-4. Add CI and deployment configuration once the first app is running.
-
-## Git workflow
-
-Use short-lived feature branches and open pull requests into `main`:
-
-```bash
-git switch -c feature/your-feature
-git add .
-git commit -m "Add your feature"
-```
+See the platform checklists before adding store-specific features or preparing a release.

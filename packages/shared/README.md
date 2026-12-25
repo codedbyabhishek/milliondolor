@@ -1,3 +1,3 @@
 # Shared package
 
-Put framework-independent code here: domain types, API clients, validation schemas, constants, and utilities used by both applications.
+Framework-independent recipe and ingredient types and starter content used by the web and mobile apps.
